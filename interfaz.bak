@@ -1,0 +1,8 @@
+#lang racket
+
+#|
+Se utiliza require puesto que, nesitamos importar de otro modulo. 
+|#
+
+(requiere "logica.rkt")
+
